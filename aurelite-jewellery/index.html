@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelite Jewellery – Shine Longer. Shine Better.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+  HEADER
+  ================================================================ -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <!-- Logo (clickable home) -->
+      <div class="logo" id="logoHome">
+        <div class="logo-icon">A</div>
+        <span class="logo-text">Aurelite<span>.</span></span>
+      </div>
+
+      <!-- Search -->
+      <div class="search-wrap" id="searchWrap">
+        <div class="search-input-wrapper">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" id="searchInput" placeholder="Search for jewellery..." />
+        </div>
+        <div class="search-dropdown" id="searchDropdown">
+          <div class="popular-searches">
+            <h4>Popular Searches</h4>
+            <div class="tags">
+              <span>Gemstone</span>
+              <span>Auspicious Jewellery</span>
+              <span>Special Coins</span>
+              <span>Pendants Under 30k</span>
+            </div>
+          </div>
+          <div class="trending-products">
+            <h4>Trending Products</h4>
+            <div class="trending-grid">
+              <div class="trending-item" data-id="1">
+                <img src="https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?w=60&h=60&fit=crop" alt="product" />
+                <span>Regal Diamond Encrusted Square...</span>
+              </div>
+              <div class="trending-item" data-id="3">
+                <img src="https://images.unsplash.com/photo-1602751584554-8ba73fad4251?w=60&h=60&fit=crop" alt="product" />
+                <span>Modish Links Diamond Ring</span>
+              </div>
+              <div class="trending-item" data-id="4">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfabef2?w=60&h=60&fit=crop" alt="product" />
+                <span>Teardrop Shaped Yellow Gold...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Icons -->
+      <div class="nav-icons">
+        <a href="#" id="authToggle" title="Account"><i class="far fa-user"></i></a>
+        <a href="#" id="wishlistToggle" title="Wishlist"><i class="far fa-heart"></i></a>
+        <a href="#" id="cartToggle" title="Cart" style="position:relative;">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================================================================
+  TOP NAV BAR (with "Home" as first link)
+  ================================================================ -->
+  <div class="top-nav-bar">
+    <div class="container">
+      <div class="nav-categories">
+        <a data-page="home" class="active"><i class="fas fa-home"></i> Home</a>
+        <span class="separator">|</span>
+        <a data-page="shop">All Jewellery</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Gold">Gold</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Diamond">Diamond</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Earrings">Earrings</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Rings">Rings</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Daily Wear">Daily Wear</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Gemstone">Gemstone</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Wedding">Wedding</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="Gifting">Gifting</a>
+        <span class="separator">|</span>
+        <a data-page="shop" data-category="More">More</a>
+      </div>
+      <div class="store-locator">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Find a Store</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  MOBILE NAV
+  ================================================================ -->
+  <div class="mobile-nav" id="mobileNav">
+    <a data-page="home"><i class="fas fa-home"></i> Home</a>
+    <a data-page="shop">All Jewellery</a>
+    <a data-page="shop" data-category="Earrings">Earrings</a>
+    <a data-page="shop" data-category="Rings">Rings</a>
+    <a data-page="shop" data-category="Necklaces">Necklaces</a>
+    <a data-page="shop" data-category="Bracelets">Bracelets</a>
+    <a data-page="about">About Us</a>
+    <a data-page="contact">Contact</a>
+    <a href="#" id="mobileWishlistToggle"><i class="far fa-heart"></i> Wishlist</a>
+    <a href="#" id="mobileAuthToggle"><i class="far fa-user"></i> Account</a>
+  </div>
+
+  <!-- ================================================================
+  AUTH MODAL
+  ================================================================ -->
+  <div class="auth-modal" id="authModal">
+    <div class="box">
+      <button class="close" id="authClose">&times;</button>
+      <div id="authFormContainer">
+        <div id="loginForm">
+          <h2>Welcome Back</h2>
+          <p class="sub">Sign in to access your wishlist &amp; orders.</p>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="loginEmail" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="loginPassword" placeholder="••••••••" />
+          </div>
+          <button class="btn btn-wine" id="loginBtn">Sign In</button>
+          <div class="toggle-link">Don't have an account? <a id="showRegister">Create one</a></div>
+          <div class="toggle-link" style="margin-top:6px;"><a id="showForgotPassword" style="font-weight:400;font-size:0.8rem;">Forgot password?</a></div>
+        </div>
+        <div id="registerForm" style="display:none;">
+          <h2>Create Account</h2>
+          <p class="sub">Join Aurelite for a sparkling experience.</p>
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" id="regName" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="regEmail" placeholder="you@example.com" />
+          </div>
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" id="regPhone" placeholder="+91 98765 43210" />
+          </div>
+          <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="regPassword" placeholder="Min 6 characters" />
+          </div>
+          <button class="btn btn-wine" id="registerBtn">Create Account</button>
+          <div class="toggle-link">Already have an account? <a id="showLogin">Sign in</a></div>
+        </div>
+        <div id="forgotForm" style="display:none;">
+          <h2>Reset Password</h2>
+          <p class="sub">We'll send you a link to reset your password.</p>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="forgotEmail" placeholder="you@example.com" />
+          </div>
+          <button class="btn btn-wine" id="forgotBtn">Send Reset Link</button>
+          <div class="toggle-link"><a id="showLoginFromForgot">Back to Sign In</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  CART SIDEBAR
+  ================================================================ -->
+  <div class="overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="header-cart">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="closeCart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-total">
+      <span>Total</span>
+      <span id="cartTotal">₹0</span>
+    </div>
+    <button class="btn btn-wine checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+  </div>
+
+  <!-- ================================================================
+  TOAST
+  ================================================================ -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ================================================================
+  PAGE: HOME
+  ================================================================ -->
+  <div class="page active" id="page-home">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="tagline">A fusion of aurum (gold) and elite.</div>
+          <h1>Shine Longer.<br /><span>Shine Better.</span></h1>
+          <p>Premium anti-tarnish, water resistant jewellery that's kind to your skin. Every piece chosen with love.</p>
+          <div class="hero-badges">
+            <span>✨ Anti-Tarnish</span>
+            <span>💧 Water Resistant</span>
+            <span>🌟 Long Lasting Shine</span>
+            <span>💛 Skin Friendly</span>
+          </div>
+          <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:10px;">
+            <a class="btn btn-wine" data-page="shop">Explore Collection</a>
+            <a class="btn btn-wine-outline" data-page="shop" data-category="New Arrivals">New Arrivals</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-image-placeholder">
+            AURELITE
+            <span class="sub-text">✦ LUXURY JEWELLERY ✦</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Shop by <span>Category</span></h2>
+          <a class="view-all" data-page="shop">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="categories-grid" id="categoriesGrid">
+          <!-- Populated by JS with real-time counts -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section class="collections-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Aurelite <span>Collections</span></h2>
+          <p>Explore our newly launched collection</p>
+        </div>
+        <div class="collections-grid" id="collectionsGrid">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Featured <span class="gold">Collections</span></h2>
+        <p class="section-sub">Curated for every moment</p>
+        <div class="product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">New <span class="gold">Arrivals</span></h2>
+        <p class="section-sub">Fresh styles, just in</p>
+        <div class="product-grid" id="newArrivalsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Best <span class="gold">Sellers</span></h2>
+        <p class="section-sub">Loved by our community</p>
+        <div class="product-grid" id="bestSellersGrid"></div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section section-light">
+      <div class="container">
+        <h2 class="section-title">What Our <span class="gold">Customers Say</span></h2>
+        <p class="section-sub">Real reviews from real people</p>
+        <div class="review-grid" id="reviewGrid"></div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" style="padding-bottom:40px;">
+      <div class="container">
+        <div class="newsletter">
+          <h2>Stay <span>Sparkling</span></h2>
+          <p>Subscribe for exclusive offers, early access &amp; jewellery styling tips.</p>
+          <div class="form">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" />
+            <button id="newsletterBtn">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <h2 class="section-title">Follow Us <span class="gold">@AureliteJewellery</span></h2>
+        <p class="section-sub">Tag us for a chance to be featured</p>
+        <div class="insta-grid" id="instaGrid">
+          <div class="item"><i class="fab fa-instagram"></i></div>
+          <div class="item"><i class="fab fa-instagram"></i></div>
+          <div class="item"><i class="fab fa-instagram"></i></div>
+          <div class="item"><i class="fab fa-instagram"></i></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================================================================
+  PAGE: SHOP (with improved filter UI)
+  ================================================================ -->
+  <div class="page" id="page-shop">
+    <div class="container" style="padding-top:100px;">
+      <h2 class="section-title">Shop <span class="gold">All</span></h2>
+      <p class="section-sub">Discover our collection of premium anti-tarnish jewellery</p>
+
+      <!-- Filters with styled groups -->
+      <div class="shop-filters">
+        <div class="filter-group">
+          <label>Category</label>
+          <select id="filterCategory">
+            <option value="">All</option>
+            <option value="Earrings">Earrings</option>
+            <option value="Necklaces">Necklaces</option>
+            <option value="Rings">Rings</option>
+            <option value="Hand Chains">Hand Chains</option>
+            <option value="Bracelets">Bracelets</option>
+            <option value="Anklets">Anklets</option>
+            <option value="Pendants">Pendants</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Price</label>
+          <select id="filterPrice">
+            <option value="">All</option>
+            <option value="0-1000">Under ₹1,000</option>
+            <option value="1000-5000">₹1,000 - ₹5,000</option>
+            <option value="5000-10000">₹5,000 - ₹10,000</option>
+            <option value="10000-20000">₹10,000 - ₹20,000</option>
+            <option value="20000-999999">₹20,000+</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Occasion</label>
+          <select id="filterOccasion">
+            <option value="">All</option>
+            <option value="Daily Wear">Daily Wear</option>
+            <option value="Wedding">Wedding</option>
+            <option value="Festive">Festive</option>
+            <option value="Gifting">Gifting</option>
+            <option value="Party">Party</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Gender</label>
+          <select id="filterGender">
+            <option value="">All</option>
+            <option value="Women">Women</option>
+            <option value="Men">Men</option>
+            <option value="Unisex">Unisex</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label>Metal & Stones</label>
+          <select id="filterMetal">
+            <option value="">All</option>
+            <option value="Gold">Gold</option>
+            <option value="Rose Gold">Rose Gold</option>
+            <option value="White Gold">White Gold</option>
+            <option value="Silver">Silver</option>
+            <option value="Diamond">Diamond</option>
+            <option value="Gemstone">Gemstone</option>
+            <option value="Pearl">Pearl</option>
+          </select>
+        </div>
+        <div class="filter-actions">
+          <button class="btn btn-wine btn-sm" id="applyFilters">Apply</button>
+          <button class="btn btn-outline btn-sm" id="resetFilters">Reset</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="shopGrid"></div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  PAGE: PRODUCT DETAIL
+  ================================================================ -->
+  <div class="page" id="page-product">
+    <div class="container" style="padding-top:100px;">
+      <div class="product-detail-grid" id="productDetail"></div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  PAGE: WISHLIST
+  ================================================================ -->
+  <div class="page" id="page-wishlist">
+    <div class="container" style="padding-top:100px;">
+      <h2 class="section-title">Your <span class="gold">Wishlist</span></h2>
+      <p class="section-sub">Items you love</p>
+      <div class="product-grid" id="wishlistGrid"></div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  PAGE: ABOUT
+  ================================================================ -->
+  <div class="page" id="page-about">
+    <div class="container" style="padding-top:100px; max-width:800px; margin:0 auto;">
+      <h1 class="section-title" style="text-align:left;">Our <span class="gold">Story</span></h1>
+      <p style="font-size:1.1rem; line-height:1.8; color:var(--gray);">
+        <em style="color:var(--wine);">"A fusion of aurum (gold) and elite. Inspired by the warmth of gold and crafted for the woman who values elegance, quality and timeless beauty in every detail."</em>
+      </p>
+      <p style="font-size:1.05rem; line-height:1.8; color:var(--gray); margin-top:20px;">
+        We are two cousin sisters – one teacher, one physiotherapist, with different paths but the same dream – to create something of our own. Our love for beautiful women's accessories brought us together and gave us the courage to start this small journey.
+      </p>
+      <p style="font-size:1.05rem; line-height:1.8; color:var(--gray); margin-top:16px;">
+        We don't create the jewellery, but we carefully choose each piece for you – pieces that are elegant, good quality and made to be loved for a long time.
+      </p>
+      <p style="font-size:1.05rem; line-height:1.8; color:var(--gray); margin-top:16px;">
+        We are just at the beginning, learning, growing and putting our heart into every little step. This is more than a small business for us, it's a dream we are building together, one day at a time, with hope and determination.
+      </p>
+      <p style="font-size:1.05rem; line-height:1.8; color:var(--gray); margin-top:16px; font-style:italic; border-left: 4px solid var(--wine); padding-left:20px;">
+        Thank you for being here, for supporting our dream and believing in us.
+      </p>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  PAGE: CONTACT
+  ================================================================ -->
+  <div class="page" id="page-contact">
+    <div class="container" style="padding-top:100px; max-width:600px; margin:0 auto;">
+      <h2 class="section-title">Contact <span class="gold">Us</span></h2>
+      <p class="section-sub">We'd love to hear from you</p>
+      <form id="contactForm" style="display:flex;flex-direction:column;gap:14px;">
+        <input type="text" placeholder="Your Name" required style="padding:12px;border:1px solid var(--gray-mid);border-radius:8px;font-family:var(--font-sans);" />
+        <input type="email" placeholder="Your Email" required style="padding:12px;border:1px solid var(--gray-mid);border-radius:8px;font-family:var(--font-sans);" />
+        <textarea rows="5" placeholder="Message" required style="padding:12px;border:1px solid var(--gray-mid);border-radius:8px;font-family:var(--font-sans);"></textarea>
+        <button class="btn btn-wine" type="submit">Send Message</button>
+      </form>
+      <div style="margin-top:36px;display:flex;flex-direction:column;gap:6px;color:var(--gray);">
+        <p><i class="fas fa-envelope" style="width:24px;color:var(--wine);"></i> hello@aurelite.com</p>
+        <p><i class="fas fa-phone" style="width:24px;color:var(--wine);"></i> +91 98765 43210</p>
+        <p><i class="fas fa-map-marker-alt" style="width:24px;color:var(--wine);"></i> Mumbai, India</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  PAGE: ADMIN
+  ================================================================ -->
+  <div class="page" id="page-admin">
+    <div class="container" style="padding-top:100px;">
+      <div class="admin-panel">
+        <div id="adminLoginPanel" class="admin-login">
+          <h2>Admin Login</h2>
+          <input type="email" id="adminEmail" placeholder="Admin Email" />
+          <input type="password" id="adminPassword" placeholder="Password" />
+          <button class="btn btn-wine" id="adminLoginBtn">Login</button>
+        </div>
+        <div id="adminDashboard" style="display:none;">
+          <h1>Admin Dashboard</h1>
+          <div class="admin-grid">
+            <div class="admin-card">
+              <h3>Add Product</h3>
+              <input type="text" id="prodName" placeholder="Product Name" />
+              <input type="text" id="prodCategory" placeholder="Category" />
+              <input type="number" id="prodPrice" placeholder="Price" />
+              <input type="number" id="prodOriginal" placeholder="Original Price (optional)" />
+              <div class="file-upload-wrapper">
+                <input type="file" id="prodImageFile" accept="image/*" multiple />
+                <div class="file-upload-label">
+                  <i class="fas fa-cloud-upload-alt"></i>
+                  <span>Upload Product Images</span>
+                </div>
+                <div class="file-name" id="fileNames"></div>
+                <div class="image-preview" id="imagePreview"></div>
+              </div>
+              <input type="text" id="prodImageUrl" placeholder="Or paste image URL" />
+              <textarea id="prodDesc" placeholder="Description" rows="3"></textarea>
+              <input type="text" id="prodBadge" placeholder="Badge (e.g. New, Sale)" />
+              <button id="addProductBtn">Add Product</button>
+            </div>
+            <div class="admin-card">
+              <h3>Manage Products</h3>
+              <div id="adminProductList"></div>
+            </div>
+            <div class="admin-card">
+              <h3>Orders</h3>
+              <div id="adminOrders">No orders yet.</div>
+            </div>
+            <div class="admin-card">
+              <h3>Analytics</h3>
+              <p>Total Products: <span id="totalProducts">0</span></p>
+              <p>Total Orders: <span id="totalOrders">0</span></p>
+            </div>
+          </div>
+          <button class="btn btn-outline" id="adminLogout" style="margin-top:20px;">Logout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================================================================
+  FOOTER
+  ================================================================ -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <h4 style="font-family:var(--font-serif);font-size:1.3rem;">Aurelite<span style="color:var(--gold);">.</span></h4>
+        <p style="margin-top:6px;">Shine Longer. Shine Better. Premium anti-tarnish jewellery for the modern woman.</p>
+        <div class="socials">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a data-page="shop">Shop All</a>
+        <a data-page="shop" data-category="Earrings">Earrings</a>
+        <a data-page="shop" data-category="Necklaces">Necklaces</a>
+        <a data-page="shop" data-category="Rings">Rings</a>
+        <a data-page="shop" data-category="Bracelets">Bracelets</a>
+      </div>
+      <div>
+        <h4>Info</h4>
+        <a data-page="about">About Us</a>
+        <a data-page="contact">Contact Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Return Policy</a>
+      </div>
+      <div>
+        <h4>Account</h4>
+        <a href="#" id="footerAuthToggle">Sign In / Register</a>
+        <a href="#" id="footerWishlistToggle">Wishlist</a>
+        <a href="#" id="footerAdminLink" class="admin-footer-link">Admin Panel</a>
+      </div>
+    </div>
+    <div class="bottom">&copy; 2026 Aurelite Jewellery. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
